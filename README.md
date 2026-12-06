@@ -83,26 +83,13 @@ const aziz = {
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=azizbinsam&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=azizbinsam&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=c9d1d9" alt="top langs" />
-
-<br/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=azizbinsam&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="streak" />
+<!-- Streak: layanan ini masih aktif -->
+<img src="https://streak-stats.demolab.com/?user=azizbinsam&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="streak" />
 
 <br/><br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=azizbinsam&theme=tokyonight&no-frame=true&no-bg=true&margin-w=10&row=1&column=7" alt="trophies" />
-
-</div>
-
----
-
-## 📈 Grafik Aktivitas
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=azizbinsam&bg_color=0d1117&color=38bdf8&line=38bdf8&point=ffffff&area=true&area_color=38bdf8&hide_border=true&custom_title=Contribution%20Graph" alt="activity graph" width="100%" />
+<!-- Dibuat oleh GitHub Actions (metrics.yml), jadi tidak bergantung layanan pihak ketiga -->
+<img src="./github-metrics.svg" alt="GitHub metrics" width="100%" />
 
 </div>
 
